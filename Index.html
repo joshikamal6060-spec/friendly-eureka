@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Valentine Proposal 💖</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(to right, #ff758c, #ff7eb3);
+        text-align: center;
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .box {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    h1 {
+        color: #ff4d6d;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        margin: 10px;
+    }
+    #yes {
+        background: #ff4d6d;
+        color: white;
+    }
+    #no {
+        background: #ccc;
+        position: absolute;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Sheetal 💖</h1>
+    <h2>Will you be my Valentine?</h2>
+    <button id="yes" onclick="yesClick()">YES 💕</button>
+    <button id="no" onmouseover="moveNo()">NO 😅</button>
+</div>
+
+<script>
+function yesClick() {
+    document.body.innerHTML = `
+        <h1 style="color:white; font-size:40px;">
+        Yayyy! 💖💖💖<br>
+        I knew it!<br>
+        Happy Valentine’s Day 😍
+        </h1>`;
+}
+
+function moveNo() {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 50);
+    const noBtn = document.getElementById("no");
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
